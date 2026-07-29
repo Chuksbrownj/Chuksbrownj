@@ -8,7 +8,7 @@ Software Engineer focused on building scalable backend systems, cloud-native app
 
 **Languages**
 
-* Go • Python • JavaScript/TypeScript • SQL
+* Go • Python • Rust • JavaScript/TypeScript • SQL
 
 **Backend & Frameworks**
 
@@ -57,6 +57,7 @@ Developing responsive, maintainable applications using clean architecture and co
 ## Ask Me About
 
 * Go (Golang)
+* Rust
 * Backend Architecture
 * REST API Development
 * Docker & CI/CD
